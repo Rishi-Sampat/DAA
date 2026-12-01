@@ -176,6 +176,7 @@
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Rishi-Sampat/DAA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1763-longest-nice-substring](https://github.com/Rishi-Sampat/DAA/tree/master/1763-longest-nice-substring) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Rishi-Sampat/DAA/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Rishi-Sampat/DAA/tree/master/2375-construct-smallest-number-from-di-string) |
 | [2864-maximum-odd-binary-number](https://github.com/Rishi-Sampat/DAA/tree/master/2864-maximum-odd-binary-number) |
 ## Sliding Window
 |  |
@@ -333,6 +334,7 @@
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Rishi-Sampat/DAA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Rishi-Sampat/DAA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Rishi-Sampat/DAA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Rishi-Sampat/DAA/tree/master/2375-construct-smallest-number-from-di-string) |
 | [2864-maximum-odd-binary-number](https://github.com/Rishi-Sampat/DAA/tree/master/2864-maximum-odd-binary-number) |
 ## Memoization
 |  |
@@ -345,6 +347,7 @@
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/Rishi-Sampat/DAA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Rishi-Sampat/DAA/tree/master/0145-binary-tree-postorder-traversal) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Rishi-Sampat/DAA/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -369,6 +372,7 @@
 | [0022-generate-parentheses](https://github.com/Rishi-Sampat/DAA/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/Rishi-Sampat/DAA/tree/master/0078-subsets) |
 | [0131-palindrome-partitioning](https://github.com/Rishi-Sampat/DAA/tree/master/0131-palindrome-partitioning) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Rishi-Sampat/DAA/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Knapsack Problem
 |  |
 | ------- |
